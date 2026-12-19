@@ -8,6 +8,23 @@ body {
     overflow: hidden;
 }
 
+.project-title {
+    position: absolute;
+    top: 15px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    color: #E1E7F5;
+    z-index: 20;
+}
+
+.project-title h1 {
+    font-size: 28px;
+    letter-spacing: 3px;
+    margin: 0 0 8px;
+    font-weight: 500;
+}
+
 .desk {
     position: relative;
     width: 700px;
@@ -127,56 +144,340 @@ body {
     top: 8px;
     left: 50%;
     width: 460px;
-    height: 180px;
+    height: 300px;
     margin-left: -230px;
+    padding: 20px;
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+#letter-drawer p {
+    color: #E1E7F5;
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0;
+    white-space: pre-line;
 }
 
 #photo-drawer {
     top: 8px;
     left: 50%;
     width: 460px;
-    height: 180px;
+    height: 300px;
     margin-left: -230px;
+    padding: 20px;
+    box-sizing: border-box;
+    overflow-y: auto;
+}
+
+#photo-drawer .photo-content {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#photo-drawer p {
+    color: #E1E7F5;
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0 0 8px;
 }
 
 #song-drawer {
     top: 8px;
     left: 50%;
     width: 460px;
-    height: 180px;
+    height: 360px;
     margin-left: -230px;
+    padding: 20px;
+    box-sizing: border-box;
+    overflow-y: auto;
+}
+
+#song-drawer .song-content {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#song-drawer p {
+    line-height: 1.5;
+}
+
+.song-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 20px;
+    color: #E1E7F5;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.song-label {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #8793AA;
+}
+
+.song-content h2 {
+    font-size: 26px;
+    margin: 0;
+}
+
+.song-artist {
+    margin: 0;
+    color: #AAB5CC;
+    font-size: 14px;
+}
+
+.song-content iframe {
+    max-width: 350px;
+    border: none;
+    border-radius: 12px;
+}
+
+.song-note {
+    font-size: 13px;
+    font-style: italic;
+    color: #AAB5CC;
+    margin-top: 5px;
 }
 
 #memory-drawer {
     top: 8px;
     left: 50%;
     width: 460px;
-    height: 180px;
+    height: 300px;
     margin-left: -230px;
+    padding: 16px;
+    box-sizing: border-box;
+    overflow-y: auto;
+}
+
+.memory-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    color: #E1E7F5;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.memory-label,
+.memory-end {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #8793AA;
+}
+
+.memory-content h2 {
+    font-size: 21px;
+    margin: 4px 0;
+}
+
+.memory-intro {
+    font-size: 12px;
+    line-height: 1.5;
+    color: #AAB5CC;
+    max-width: 300px;
+}
+
+.memory-list {
+    width: 90%;
+    text-align: left;
+}
+
+.memory-list p {
+    font-size: 12px;
+    line-height: 1.5;
+    margin: 5px 0;
+}
+
+.memory-content blockquote {
+    max-width: 320px;
+    margin: 8px 0;
+    padding: 8px 12px;
+    border-left: 2px solid #8793AA;
+    color: #BAC5DA;
+    font-size: 12px;
+    font-style: italic;
 }
 
 #place-drawer {
     top: 8px;
     left: 50%;
     width: 460px;
-    height: 180px;
+    height: 300px;
     margin-left: -230px;
+    padding: 14px;
+    box-sizing: border-box;
+    overflow-y: auto;
+}
+
+.place-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    width: 100%;
+    color: #E1E7F5;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.place-content img {
+    width: 170px;
+    height: 90px;
+    object-fit: cover;
+    border: 4px solid #8793AA;
+    border-radius: 3px;
+}
+
+.place-label {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #8793AA;
+}
+
+.place-content h2 {
+    margin: 5px 0;
+    font-size: 21px;
+}
+
+.place-content p {
+    margin: 3px 0;
+    line-height: 1.4;
+    font-size: 12px;
+}
+
+.place-description {
+    max-width: 320px;
+    color: #BAC5DA;
+}
+
+.place-note {
+    font-style: italic;
+    color: #AAB5CC;
+    margin-top: 10px !important;
 }
 
 #list-drawer {
     top: 8px;
     left: 50%;
     width: 460px;
-    height: 180px;
+    height: 300px;
     margin-left: -230px;
+    padding: 14px;
+    box-sizing: border-box;
+    overflow-y: auto;
+}
+
+.list-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    width: 100%;
+    color: #E1E7F5;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.list-content img {
+    width: 140px;
+    height: 75px;
+    object-fit: cover;
+    border: 3px solid #8793AA;
+}
+
+.list-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #8793AA;
+}
+
+.list-content h2 {
+    margin: 3px 0;
+    font-size: 21px;
+}
+
+.list-subtitle {
+    font-size: 12px;
+    color: #AAB5CC;
+}
+
+.list-content ol {
+    width: 90%;
+    padding-left: 25px;
+    text-align: left;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.list-note {
+    font-size: 12px;
+    font-style: italic;
+    color: #AAB5CC;
 }
 
 #unknown-drawer {
     top: 8px;
     left: 50%;
     width: 460px;
-    height: 180px;
+    height: 320px;
     margin-left: -230px;
+    padding: 14px;
+    box-sizing: border-box;
+    overflow-y: auto;
+}
+
+.unknown-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    width: 100%;
+    color: #E1E7F5;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.unknown-content img {
+    width: 120px;
+    height: 85px;
+    object-fit: cover;
+    border: 3px solid #8793AA;
+}
+
+.unknown-label,
+.unknown-end {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #8793AA;
+}
+
+.unknown-content h2 {
+    font-size: 19px;
+    margin: 3px 0;
+}
+
+.unknown-details p,
+.unknown-description {
+    font-size: 12px;
+    line-height: 1.5;
+    margin: 2px 0;
+}
+
+.unknown-content blockquote {
+    max-width: 340px;
+    margin: 5px 0;
+    padding: 8px 12px;
+    border-left: 2px solid #8793AA;
+    color: #BAC5DA;
+    font-style: italic;
+    font-size: 13px;
 }
 
 /* Letter */
@@ -261,3 +562,20 @@ body {
     transition: transform 0.6s;
 }
 
+.photo-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 15px;
+    color: #E1E7F5;
+    text-align: center;
+}
+
+.photo-content img {
+    width: 180px;
+    height: 110px;
+    object-fit: cover;
+    border: 5px solid #E1E7F5;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.4);
+}
