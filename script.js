@@ -8,6 +8,8 @@ const memory = document.querySelector("#memory");
 const place = document.querySelector("#place");
 const list = document.querySelector("#list");
 
+const stage = document.querySelector(".stage");
+
 let x = 0;
 let y = 0;
 
@@ -30,49 +32,63 @@ document.onkeydown = function (event) {
     // Letter
     if (x === letter.offsetLeft && y === letter.offsetTop) {
         letter.classList.add("big");
+        stage.classList.add("open-letter");
     } else {
         letter.classList.remove("big");
+        stage.classList.remove("open-letter");
     }
 
     // Photo
     if (x === photo.offsetLeft && y === photo.offsetTop) {
         photo.classList.add("big");
+        stage.classList.add("open-photo");
     } else {
         photo.classList.remove("big");
+        stage.classList.remove("open-photo");
     }
 
     // Song
     if (x === song.offsetLeft && y === song.offsetTop) {
         song.classList.add("big");
+        stage.classList.add("open-song");
     } else {
         song.classList.remove("big");
+        stage.classList.remove("open-song");
     }
 
     // Unknown
     if (x === unknown.offsetLeft && y === unknown.offsetTop) {
         unknown.classList.add("big");
+        stage.classList.add("open-unknown");
     } else {
         unknown.classList.remove("big");
+        stage.classList.remove("open-unknown");
     }
 
     // Memory
     if (x === memory.offsetLeft && y === memory.offsetTop) {
         memory.classList.add("big");
+        stage.classList.add("open-memory");
     } else {
         memory.classList.remove("big");
+        stage.classList.remove("open-memory");
     }
 
     // Place
     if (x === place.offsetLeft && y === place.offsetTop) {
         place.classList.add("big");
+        stage.classList.add("open-place");
     } else {
         place.classList.remove("big");
+        stage.classList.remove("open-place");
     }
 
     // List
     if (x === list.offsetLeft && y === list.offsetTop) {
         list.classList.add("big");
+        stage.classList.add("open-list")
     } else {
         list.classList.remove("big");
+        stage.classList.remove("open-list");
     }
 };
